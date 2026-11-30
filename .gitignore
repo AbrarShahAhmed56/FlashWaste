@@ -1,0 +1,22 @@
+# Ignore a specific file
+results.png
+results.txt
+yolov5_results.zip
+yolov8_results_2.zip
+yolov8_results.zip
+yolov8n.pt
+yolov8s.pt
+Food Waste Detection Yolo V8.v1i.yolov8.zip
+
+# Ignore an entire folder (use a trailing slash)
+yolov5_results/
+yolov8_results_2/
+.vscode/
+
+# Ignore all files with a specific extension
+
+# Ignore a file only in the root directory
+
+
+# Exception: track a specific file inside an ignored folder or pattern
+!README.md
